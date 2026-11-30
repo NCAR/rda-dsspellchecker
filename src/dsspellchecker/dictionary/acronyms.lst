@@ -26,6 +26,7 @@ AOGCM | Atmosphere-Ocean General Circulation Model
 ASCII | American Standard Code for Information Interchange
 ASEAN | Association of Southeast Asian Nations
 ASECNA | L'Agence pour la Securite de la Navigation aerienne en Afrique et a Madagascar
+ASIA-AQ | Airborne and Satellite Investigation of Asian Air Quality
 ASIMET | Air-Sea Interaction Meteorology
 ASOS | Automated Surface Observing System
 ASR | Arctic System Reanalysis
@@ -159,6 +160,9 @@ FAO | Food and Agriculture Organization
 FCDS | U.S. Navy Future Common Display System
 FGGE | First GARP Global Experiment
 FINN | Fire INventory from NCAR
+FINNv2.6 | Fire INventory from NCAR version 2.6
+FINNv2.7 | Fire INventory from NCAR version 2.7
+FINNv2.7-Hourly | Fire INventory from NCAR version 2.7 hourly extension
 FNL | NCEP Final Operational Global Analysis
 FNOC | U.S. Navy Fleet Numerical Oceanography Center
 FNWC | U.S. Navy Fleet Numerical Weather Center
