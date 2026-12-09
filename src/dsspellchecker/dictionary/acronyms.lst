@@ -160,9 +160,11 @@ FAO | Food and Agriculture Organization
 FCDS | U.S. Navy Future Common Display System
 FGGE | First GARP Global Experiment
 FINN | Fire INventory from NCAR
+FINNv2.5 | Fire INventory from NCAR version 2.5
 FINNv2.6 | Fire INventory from NCAR version 2.6
 FINNv2.7 | Fire INventory from NCAR version 2.7
 FINNv2.7-Hourly | Fire INventory from NCAR version 2.7 hourly extension
+FINNv2.9 | Fire INventory from NCAR version 2.9
 FINNv2.9.2 | Fire INventory from NCAR version 2.9.2
 FNL | NCEP Final Operational Global Analysis
 FNOC | U.S. Navy Fleet Numerical Oceanography Center
@@ -330,6 +332,7 @@ NCC | U.S. National Climatic Center
 NCDC | U.S. National Climatic Data Center
 NCEP | U.S. National Centers for Environmental Prediction
 NDAS | NAM Data Assimilation System
+NEIVAv1.0 | Next-generation Emissions InVentory expansion of Akagi et al. (2011) version 1.0
 NESDIS | U.S. National Environmental Satellite, Data, and Information Service
 NESS | U.S. National Environmental Satellite Services
 netCDF | Network Common Data Form
