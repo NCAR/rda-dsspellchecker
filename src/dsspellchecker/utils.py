@@ -50,7 +50,7 @@ def unknown(text, lstname, cursor, **kwargs):
             n += 1
             continue
 
-        if cword[0:4] == "non-":
+        if lstname != "exact_others" and cword[0:4] == "non-":
             cword = cword[4:]
 
         if len(separator) == 0:
