@@ -60,7 +60,8 @@ def unknown(text, lstname, cursor, **kwargs):
                 if is_valid_word(cword, lstname, cursor):
                     if pword == "et" and cword == "al":
                         pass
-                    elif not pword.replace(".", "").isnumeric():
+                    elif (not pword.replace(".", "").isnumeric() and not
+                            re.compile(r"\d+(.\d+)?(e-\d+)?").match(pword)):
                         misspelled_words.append(words[n])
 
                 elif (cword in ('am', 'AM', 'pm', 'PM') and
