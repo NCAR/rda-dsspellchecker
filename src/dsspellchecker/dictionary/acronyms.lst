@@ -114,6 +114,7 @@ DVIP | Digital Video Integrator and Processor
 DWD | Deutscher Wetterdienst
 E3SM | Energy Exascale Earth System Model
 E3SMv2 | Energy Exascale Earth System Model version 2
+E3SMv2.1 | Energy Exascale Earth System Model version 2.1
 EaSM | Earth System Models
 ECDAS | ECMWF Climate Data Assimilation System
 EC-Earth | A European community Earth System Model
@@ -314,6 +315,7 @@ MOS | Model Output Statistics
 MOZART | Model for OZone and Related chemical Tracers
 MOZART-T1 | Model for OZone and Related chemical Tracers - T1 mechanism
 MPAS | Model for Prediction Across Scales
+MPI-WRF | WRF with Message Passing Interface
 mPWP | mid Pliocene Warm Period
 MRF | Medium-range Forecast
 MRI | JMA Meteorological Research Institute
